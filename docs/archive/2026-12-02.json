@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-02",
+  "date_ca": "Dimecres, 2 de desembre de 2026",
+  "day_of_year": 336,
+  "days_remaining": 29,
+  "week": 49,
+  "location": "Barcelona",
+  "sunrise": "07:59",
+  "sunset": "17:22",
+  "moon_phase": "quart minvant",
+  "saints": [
+    "Santa Bibiana Verge i màrtir",
+    "Sant Cromaci d'Aquileia Bisbe"
+  ],
+  "saint_source": {
+    "name": "Conferència Episcopal Tarraconense",
+    "url": "https://santoral.tarraconense.cat/Calendari/2026/12/2",
+    "status": "live"
+  },
+  "efemerides": [
+    {
+      "year": null,
+      "title": "1838 . Xest , Foia de Bunyol : els carlins capitanejats per Francesc Tallada i Forcadell…",
+      "text": "1838 . Xest , Foia de Bunyol : els carlins capitanejats per Francesc Tallada i Forcadell perden la batalla de Xest a la Primera Guerra Carlina.",
+      "scope": "CAT",
+      "territory": "Països Catalans",
+      "category": "historia_politica_geografia",
+      "importance": 3,
+      "source_name": "Viquipèdia catalana — efemèrides del dia",
+      "source_url": "https://ca.wikipedia.org/wiki/2_de_desembre",
+      "verified": false,
+      "origin": "automatic",
+      "score": 10
+    },
+    {
+      "year": null,
+      "title": "1957 , vora Castro Urdiales : mor el darrer maquis de Cantàbria , Francisco Bedoya Gutiérrez",
+      "text": "1957 , vora Castro Urdiales : mor el darrer maquis de Cantàbria , Francisco Bedoya Gutiérrez.",
+      "scope": "ESP",
+      "territory": "Espanya",
+      "category": "historia_politica_geografia",
+      "importance": 2,
+      "source_name": "Viquipèdia catalana — efemèrides del dia",
+      "source_url": "https://ca.wikipedia.org/wiki/2_de_desembre",
+      "verified": false,
+      "origin": "automatic",
+      "score": 4
+    },
+    {
+      "year": null,
+      "title": "1852 , París , França : Lluís Napoleó Bonaparte es proclama Emperador del Segon Imperi…",
+      "text": "1852 , París , França : Lluís Napoleó Bonaparte es proclama Emperador del Segon Imperi Francès amb el nom de Napoleó III.",
+      "scope": "EUR",
+      "territory": "Europa",
+      "category": "historia_politica_geografia",
+      "importance": 4,
+      "source_name": "Viquipèdia catalana — efemèrides del dia",
+      "source_url": "https://ca.wikipedia.org/wiki/2_de_desembre",
+      "verified": false,
+      "origin": "automatic",
+      "score": 13
+    },
+    {
+      "year": null,
+      "title": "1805 , Austerlitz , Moràvia , República Txeca : L'exèrcit francès, dirigit per Napoleó, venç…",
+      "text": "1805 , Austerlitz , Moràvia , República Txeca : L'exèrcit francès, dirigit per Napoleó, venç en la batalla d'Austerlitz contra els exèrcits russos i austríac i que va significar la destrossa de la Tercera Coalició.",
+      "scope": "GLOBAL",
+      "territory": "Món",
+      "category": "historia_politica_geografia",
+      "importance": 3,
+      "source_name": "Viquipèdia catalana — efemèrides del dia",
+      "source_url": "https://ca.wikipedia.org/wiki/2_de_desembre",
+      "verified": false,
+      "origin": "automatic",
+      "score": 10
+    }
+  ],
+  "scope_order": [
+    "CAT",
+    "ESP",
+    "EUR",
+    "GLOBAL"
+  ],
+  "refrany": null,
+  "seasonal_note": "El desembre concentra feines de poda, manteniment i protecció dels conreus d'hivern.",
+  "seasonal_foods": {
+    "fruites": [
+      "taronja navel",
+      "poma Reineta",
+      "mandarina",
+      "poma Gala"
+    ],
+    "hortalisses": [
+      "patata tardana",
+      "escarola",
+      "espinacs",
+      "coliflor",
+      "calçot"
+    ],
+    "pesca": [
+      "galera",
+      "calamar",
+      "sípia"
+    ],
+    "all": {
+      "fruites": [
+        "clementina",
+        "mandarina",
+        "taronja navel",
+        "poma Golden",
+        "pomes vermelles",
+        "poma Fuji",
+        "poma Reineta",
+        "poma Gala",
+        "pera Williams",
+        "pera Blanquilla",
+        "pera Conference",
+        "raïm"
+      ],
+      "hortalisses": [
+        "patata tardana",
+        "ceba",
+        "calçot",
+        "all tendre",
+        "porro",
+        "pèsols",
+        "espinacs",
+        "bleda",
+        "enciam",
+        "escarola",
+        "tomàquet",
+        "pastanaga",
+        "carxofa",
+        "api",
+        "col",
+        "coliflor",
+        "bròquil"
+      ],
+      "pesca": [
+        "galera",
+        "sípia",
+        "llenguado",
+        "calamar",
+        "bonítol",
+        "lluç"
+      ]
+    },
+    "source": {
+      "name": "Generalitat de Catalunya — calendari de productes de temporada",
+      "url": "https://agricultura.gencat.cat/web/.content/04-alimentacio/cadena-alimentaria/codi-bones-practiques-comercials/documents/fitxers-binaris/calendari-productes-temporada.pdf",
+      "note": "La temporada pot variar segons la comarca, l’anyada i les condicions meteorològiques."
+    }
+  },
+  "international_days": [],
+  "quote": {
+    "author": "Miquel Martí i Pol",
+    "text": "Tot està per fer i tot és possible.",
+    "source": "Ara mateix"
+  },
+  "generated_at": "2026-12-02T01:17:43+01:00"
+}
