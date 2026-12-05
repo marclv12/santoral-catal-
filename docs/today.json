@@ -1,78 +1,64 @@
 {
-  "date": "2026-12-04",
-  "date_ca": "Divendres, 4 de desembre de 2026",
-  "day_of_year": 338,
-  "days_remaining": 27,
+  "date": "2026-12-05",
+  "date_ca": "Dissabte, 5 de desembre de 2026",
+  "day_of_year": 339,
+  "days_remaining": 26,
   "week": 49,
   "location": "Barcelona",
-  "sunrise": "08:01",
+  "sunrise": "08:02",
   "sunset": "17:21",
   "moon_phase": "minvant",
   "saints": [
-    "Sant Joan Damascè Prevere i doctor de l'Església",
-    "Santa Bàrbara Verge i màrtir"
+    "Sant Sabes Abat",
+    "Santa Crispina de Tebaste Màrtir"
   ],
   "saint_source": {
     "name": "Conferència Episcopal Tarraconense",
-    "url": "https://santoral.tarraconense.cat/Calendari/2026/12/4",
+    "url": "https://santoral.tarraconense.cat/Calendari/2026/12/5",
     "status": "live"
   },
   "efemerides": [
     {
-      "year": 1997,
-      "title": "La UNESCO declara Patrimoni de la Humanitat el Palau de la Música Catalana i l' Hospital de…",
-      "text": "La UNESCO declara Patrimoni de la Humanitat el Palau de la Música Catalana i l' Hospital de la Santa Creu i Sant Pau , ambdós a Barcelona ( Catalunya ).",
+      "year": 1977,
+      "title": "Es reprèn la publicació del DOGC , amb la publicació del Reial decret 41/1977, de 29 de…",
+      "text": "Es reprèn la publicació del DOGC , amb la publicació del Reial decret 41/1977, de 29 de setembre , de restabliment provisional de la Generalitat de Catalunya , i nomenament de Josep Tarradellas com a President de la Generalitat.",
       "scope": "CAT",
       "territory": "Països Catalans",
       "category": "historia_politica_geografia",
-      "importance": 3,
+      "importance": 4,
       "source_name": "Viquipèdia catalana — efemèrides del dia",
-      "source_url": "https://ca.wikipedia.org/wiki/4_de_desembre",
+      "source_url": "https://ca.wikipedia.org/wiki/5_de_desembre",
       "verified": false,
       "origin": "automatic",
-      "score": 7
+      "score": 13
     },
     {
-      "year": 1977,
-      "title": "Protestes a diverses ciutats andaluses per la autonomia . A dia d'avui el 4 de desembre es…",
-      "text": "Protestes a diverses ciutats andaluses per la autonomia . A dia d'avui el 4 de desembre es reivindicat com a diada nacional d'aquest territori per alguns grups nacionalistes i sobiranistes.",
-      "scope": "ESP",
-      "territory": "Espanya",
-      "category": "historia_politica_geografia",
-      "importance": 3,
-      "source_name": "Viquipèdia catalana — efemèrides del dia",
-      "source_url": "https://ca.wikipedia.org/wiki/4_de_desembre",
-      "verified": false,
-      "origin": "automatic",
-      "score": 10
-    },
-    {
-      "year": 1110,
-      "title": "Els croats conquereixen Sidò",
-      "text": "Els croats conquereixen Sidò.",
+      "year": 1798,
+      "title": "Luxemburg i els Països Baixos del Sud : els revolucionaris francesos van guanyar la Guerra…",
+      "text": "Luxemburg i els Països Baixos del Sud : els revolucionaris francesos van guanyar la Guerra dels Camperols.",
       "scope": "EUR",
       "territory": "Europa",
       "category": "historia_politica_geografia",
       "importance": 3,
       "source_name": "Viquipèdia catalana — efemèrides del dia",
-      "source_url": "https://ca.wikipedia.org/wiki/4_de_desembre",
+      "source_url": "https://ca.wikipedia.org/wiki/5_de_desembre",
       "verified": false,
       "origin": "automatic",
-      "score": 9
+      "score": 7
     },
     {
-      "year": 2011,
-      "title": "Eleccions legislatives russes de 2011",
-      "text": "Eleccions legislatives russes de 2011.",
+      "year": 2004,
+      "title": "Tikrit (l' Iraq ): els insurgents maten 17 obrers d'una empresa que treballa per a l'exèrcit…",
+      "text": "Tikrit (l' Iraq ): els insurgents maten 17 obrers d'una empresa que treballa per a l'exèrcit dels Estats Units ( Guerra de l'Iraq ).",
       "scope": "GLOBAL",
       "territory": "Món",
       "category": "historia_politica_geografia",
-      "importance": 2,
+      "importance": 3,
       "source_name": "Viquipèdia catalana — efemèrides del dia",
-      "source_url": "https://ca.wikipedia.org/wiki/4_de_desembre",
+      "source_url": "https://ca.wikipedia.org/wiki/5_de_desembre",
       "verified": false,
       "origin": "automatic",
-      "score": 5
+      "score": 10
     }
   ],
   "scope_order": [
@@ -85,22 +71,22 @@
   "seasonal_note": "El desembre concentra feines de poda, manteniment i protecció dels conreus d'hivern.",
   "seasonal_foods": {
     "fruites": [
-      "pera Williams",
-      "poma Golden",
+      "mandarina",
+      "pera Blanquilla",
       "poma Gala",
-      "poma Fuji"
+      "pomes vermelles"
     ],
     "hortalisses": [
-      "escarola",
-      "carxofa",
-      "coliflor",
-      "calçot",
-      "espinacs"
+      "pastanaga",
+      "col",
+      "enciam",
+      "bleda",
+      "pèsols"
     ],
     "pesca": [
-      "sípia",
-      "lluç",
-      "bonítol"
+      "llenguado",
+      "bonítol",
+      "sípia"
     ],
     "all": {
       "fruites": [
@@ -157,5 +143,5 @@
     "text": "Tota política que no fem nosaltres serà feta contra nosaltres.",
     "source": "Diccionari per a ociosos"
   },
-  "generated_at": "2026-12-04T07:19:24+01:00"
+  "generated_at": "2026-12-05T15:40:55+01:00"
 }
