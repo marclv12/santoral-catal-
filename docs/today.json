@@ -1,78 +1,79 @@
 {
-  "date": "2026-12-11",
-  "date_ca": "Divendres, 11 de desembre de 2026",
-  "day_of_year": 345,
-  "days_remaining": 20,
+  "date": "2026-12-12",
+  "date_ca": "Dissabte, 12 de desembre de 2026",
+  "day_of_year": 346,
+  "days_remaining": 19,
   "week": 50,
   "location": "Barcelona",
-  "sunrise": "08:07",
+  "sunrise": "08:08",
   "sunset": "17:21",
   "moon_phase": "creixent",
   "saints": [
-    "Sant Damas I Papa",
-    "Santa Ida"
+    "Mare de Déu de Guadalupe de Mèxic",
+    "Sant Espiridó Bisbe",
+    "Santa Joana Francesca de Chantal Religiosa"
   ],
   "saint_source": {
     "name": "Conferència Episcopal Tarraconense",
-    "url": "https://santoral.tarraconense.cat/Calendari/2026/12/11",
+    "url": "https://santoral.tarraconense.cat/Calendari/2026/12/12",
     "status": "live"
   },
   "efemerides": [
     {
-      "year": 1809,
-      "title": "Girona : els defensors de la ciutat signen la rendició al final del setge de Girona de 1809…",
-      "text": "Girona : els defensors de la ciutat signen la rendició al final del setge de Girona de 1809 a l'exèrcit napoleònic durant la guerra del Francès.",
+      "year": null,
+      "title": "2000 , Girona : la Universitat de Girona inaugura el campus esportiu de Montilivi",
+      "text": "2000 , Girona : la Universitat de Girona inaugura el campus esportiu de Montilivi.",
       "scope": "CAT",
       "territory": "Països Catalans",
       "category": "historia_politica_geografia",
       "importance": 3,
       "source_name": "Viquipèdia catalana — efemèrides del dia",
-      "source_url": "https://ca.wikipedia.org/wiki/11_de_desembre",
+      "source_url": "https://ca.wikipedia.org/wiki/12_de_desembre",
       "verified": false,
       "origin": "automatic",
-      "score": 10
+      "score": 7
     },
     {
-      "year": 1813,
-      "title": "Valençay , Françaː Tractat de Valençay , on Napoleó reconeix el seu presoner, Ferran VII ,…",
-      "text": "Valençay , Françaː Tractat de Valençay , on Napoleó reconeix el seu presoner, Ferran VII , com el legítim rei d'Espanya i el deixa en llibertat.",
+      "year": null,
+      "title": "1509 , Blois , Regne de França : s'hi signa el Tractat de Blois de 1509 pel qual s'assegura…",
+      "text": "1509 , Blois , Regne de França : s'hi signa el Tractat de Blois de 1509 pel qual s'assegura la successió a la Corona de Castella de Carles d'Habsburg.",
       "scope": "ESP",
       "territory": "Espanya",
       "category": "historia_politica_geografia",
       "importance": 4,
       "source_name": "Viquipèdia catalana — efemèrides del dia",
-      "source_url": "https://ca.wikipedia.org/wiki/11_de_desembre",
+      "source_url": "https://ca.wikipedia.org/wiki/12_de_desembre",
       "verified": false,
       "origin": "automatic",
       "score": 13
     },
     {
-      "year": 2010,
-      "title": "Estocolm , Suècia : Succeeixen dues explosions al districte comercial; el govern anuncia que…",
-      "text": "Estocolm , Suècia : Succeeixen dues explosions al districte comercial; el govern anuncia que no ho tractarà com un atac terrorista.",
+      "year": null,
+      "title": "1991 , Rússia : La RSFS de Rússia va deixar de formar part de la Unió Soviètica",
+      "text": "1991 , Rússia : La RSFS de Rússia va deixar de formar part de la Unió Soviètica.",
       "scope": "EUR",
       "territory": "Europa",
       "category": "historia_politica_geografia",
       "importance": 3,
       "source_name": "Viquipèdia catalana — efemèrides del dia",
-      "source_url": "https://ca.wikipedia.org/wiki/11_de_desembre",
+      "source_url": "https://ca.wikipedia.org/wiki/12_de_desembre",
       "verified": false,
       "origin": "automatic",
-      "score": 10
+      "score": 7
     },
     {
-      "year": 2016,
-      "title": "el Caire , Egipte: L' atemptat del Caire de desembre de 2016 contra l' església copta de…",
-      "text": "el Caire , Egipte: L' atemptat del Caire de desembre de 2016 contra l' església copta de Sant Pere i Sant Pau , prop de la Catedral de Sant Marc, mata 24 persones.",
+      "year": 1816,
+      "title": "Es crea el Regne de les Dues Sicílies amb la unificació del Regne de Sicília i el Regne de…",
+      "text": "Es crea el Regne de les Dues Sicílies amb la unificació del Regne de Sicília i el Regne de Nàpols i Ferran I de les Dues Sicílies n'és el seu primer rei.",
       "scope": "GLOBAL",
       "territory": "Món",
       "category": "historia_politica_geografia",
       "importance": 3,
       "source_name": "Viquipèdia catalana — efemèrides del dia",
-      "source_url": "https://ca.wikipedia.org/wiki/11_de_desembre",
+      "source_url": "https://ca.wikipedia.org/wiki/12_de_desembre",
       "verified": false,
       "origin": "automatic",
-      "score": 10
+      "score": 7
     }
   ],
   "scope_order": [
@@ -85,22 +86,22 @@
   "seasonal_note": "El desembre concentra feines de poda, manteniment i protecció dels conreus d'hivern.",
   "seasonal_foods": {
     "fruites": [
-      "mandarina",
-      "poma Reineta",
-      "poma Golden",
-      "taronja navel"
+      "taronja navel",
+      "raïm",
+      "poma Gala",
+      "pera Williams"
     ],
     "hortalisses": [
-      "api",
-      "pastanaga",
-      "porro",
-      "patata tardana",
-      "enciam"
+      "pèsols",
+      "coliflor",
+      "ceba",
+      "bleda",
+      "escarola"
     ],
     "pesca": [
-      "bonítol",
-      "sípia",
-      "llenguado"
+      "llenguado",
+      "calamar",
+      "sípia"
     ],
     "all": {
       "fruites": [
@@ -153,9 +154,9 @@
   },
   "international_days": [],
   "quote": {
-    "author": "Joan Maragall",
-    "text": "La sardana és la dansa més bella de totes les danses que es fan i es desfan.",
-    "source": "La sardana"
+    "author": "Joan Fuster",
+    "text": "Tota política que no fem nosaltres serà feta contra nosaltres.",
+    "source": "Diccionari per a ociosos"
   },
-  "generated_at": "2026-12-11T23:22:05+01:00"
+  "generated_at": "2026-12-12T22:00:23+01:00"
 }
