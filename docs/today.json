@@ -1,79 +1,78 @@
 {
-  "date": "2026-12-15",
-  "date_ca": "Dimarts, 15 de desembre de 2026",
-  "day_of_year": 349,
-  "days_remaining": 16,
+  "date": "2026-12-16",
+  "date_ca": "Dimecres, 16 de desembre de 2026",
+  "day_of_year": 350,
+  "days_remaining": 15,
   "week": 51,
   "location": "Barcelona",
-  "sunrise": "08:10",
+  "sunrise": "08:11",
   "sunset": "17:22",
   "moon_phase": "quart creixent",
   "saints": [
-    "Sant Valerià Bisbe màrtir",
-    "Santa Cristiana",
-    "Santa Sílvia"
+    "Sant Josep Manyanet Prevere",
+    "Santa Adelaida o Alícia"
   ],
   "saint_source": {
     "name": "Conferència Episcopal Tarraconense",
-    "url": "https://santoral.tarraconense.cat/Calendari/2026/12/15",
+    "url": "https://santoral.tarraconense.cat/Calendari/2026/12/16",
     "status": "live"
   },
   "efemerides": [
     {
-      "year": 1829,
-      "title": "Maó : És inaugurat el Teatre Principal de Maó , el teatre d'òpera més antic d' Espanya",
-      "text": "Maó : És inaugurat el Teatre Principal de Maó , el teatre d'òpera més antic d' Espanya.",
+      "year": null,
+      "title": "2003 , Barcelona : el Parlament de Catalunya elegeix Pasqual Maragall president de la…",
+      "text": "2003 , Barcelona : el Parlament de Catalunya elegeix Pasqual Maragall president de la Generalitat de Catalunya.",
       "scope": "CAT",
       "territory": "Països Catalans",
       "category": "historia_politica_geografia",
       "importance": 3,
       "source_name": "Viquipèdia catalana — efemèrides del dia",
-      "source_url": "https://ca.wikipedia.org/wiki/15_de_desembre",
-      "verified": false,
-      "origin": "automatic",
-      "score": 7
-    },
-    {
-      "year": 1834,
-      "title": "Arquijas ( Navarra ): la batalla d'Arquijas de la primera guerra carlina va acabar amb la…",
-      "text": "Arquijas ( Navarra ): la batalla d'Arquijas de la primera guerra carlina va acabar amb la retirada dels dos bàndols.",
-      "scope": "ESP",
-      "territory": "Espanya",
-      "category": "historia_politica_geografia",
-      "importance": 3,
-      "source_name": "Viquipèdia catalana — efemèrides del dia",
-      "source_url": "https://ca.wikipedia.org/wiki/15_de_desembre",
+      "source_url": "https://ca.wikipedia.org/wiki/16_de_desembre",
       "verified": false,
       "origin": "automatic",
       "score": 10
     },
     {
-      "year": 533,
-      "title": "A prop de Cartago : Batalla de Tricamàrum , última batalla de la Guerra Vandàlica…",
-      "text": "A prop de Cartago : Batalla de Tricamàrum , última batalla de la Guerra Vandàlica enfrontament entre les forces dels vàndals , i les tropes de l' Imperi Romà d'Orient . Victòria romana d'Orient.",
-      "scope": "EUR",
-      "territory": "Europa",
+      "year": 1899,
+      "title": "L' Imperi Alemany adquireix les illes Carolines , Mariannes i Palau després de comprar-les a…",
+      "text": "L' Imperi Alemany adquireix les illes Carolines , Mariannes i Palau després de comprar-les a Espanya.",
+      "scope": "ESP",
+      "territory": "Espanya",
       "category": "historia_politica_geografia",
       "importance": 4,
       "source_name": "Viquipèdia catalana — efemèrides del dia",
-      "source_url": "https://ca.wikipedia.org/wiki/15_de_desembre",
+      "source_url": "https://ca.wikipedia.org/wiki/16_de_desembre",
       "verified": false,
       "origin": "automatic",
       "score": 13
     },
     {
-      "year": 1937,
-      "title": "Terol : comença la batalla de Terol que acabarà el 22 de febrer de 1938 amb victòria franquista",
-      "text": "Terol : comença la batalla de Terol que acabarà el 22 de febrer de 1938 amb victòria franquista.",
+      "year": null,
+      "title": "1944 , Regió de les Ardenes (regió entre Bèlgica , Luxemburg i França : Comença la batalla…",
+      "text": "1944 , Regió de les Ardenes (regió entre Bèlgica , Luxemburg i França : Comença la batalla de les Ardenes . L'exèrcit alemany intenta frenar l'avançament de les tropes aliades, però va fracassar ( Segona Guerra Mundial ).",
+      "scope": "EUR",
+      "territory": "Europa",
+      "category": "historia_politica_geografia",
+      "importance": 3,
+      "source_name": "Viquipèdia catalana — efemèrides del dia",
+      "source_url": "https://ca.wikipedia.org/wiki/16_de_desembre",
+      "verified": false,
+      "origin": "automatic",
+      "score": 10
+    },
+    {
+      "year": null,
+      "title": "1966 , Nova York : les Nacions Unides acorden el Pacte Internacional de Drets Civils i…",
+      "text": "1966 , Nova York : les Nacions Unides acorden el Pacte Internacional de Drets Civils i Polítics , el qual, entre d'altres, reconeix el dret de tots els pobles a l' autodeterminació.",
       "scope": "GLOBAL",
       "territory": "Món",
       "category": "historia_politica_geografia",
       "importance": 3,
       "source_name": "Viquipèdia catalana — efemèrides del dia",
-      "source_url": "https://ca.wikipedia.org/wiki/15_de_desembre",
+      "source_url": "https://ca.wikipedia.org/wiki/16_de_desembre",
       "verified": false,
       "origin": "automatic",
-      "score": 7
+      "score": 10
     }
   ],
   "scope_order": [
@@ -86,22 +85,22 @@
   "seasonal_note": "El desembre concentra feines de poda, manteniment i protecció dels conreus d'hivern.",
   "seasonal_foods": {
     "fruites": [
-      "poma Gala",
-      "pera Williams",
-      "poma Golden",
-      "raïm"
+      "poma Reineta",
+      "poma Fuji",
+      "pomes vermelles",
+      "poma Gala"
     ],
     "hortalisses": [
-      "ceba",
+      "calçot",
+      "api",
       "bleda",
-      "carxofa",
-      "escarola",
-      "calçot"
+      "espinacs",
+      "pastanaga"
     ],
     "pesca": [
-      "calamar",
       "llenguado",
-      "sípia"
+      "lluç",
+      "galera"
     ],
     "all": {
       "fruites": [
@@ -154,9 +153,9 @@
   },
   "international_days": [],
   "quote": {
-    "author": "Salvador Espriu",
-    "text": "Ens mantindrem fidels per sempre més al servei d'aquest poble.",
-    "source": "Inici de càntic en el temple"
+    "author": "Joan Fuster",
+    "text": "Tota política que no fem nosaltres serà feta contra nosaltres.",
+    "source": "Diccionari per a ociosos"
   },
-  "generated_at": "2026-12-15T00:21:17+01:00"
+  "generated_at": "2026-12-16T02:30:53+01:00"
 }
