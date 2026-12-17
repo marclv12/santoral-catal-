@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-17",
+  "date_ca": "Dijous, 17 de desembre de 2026",
+  "day_of_year": 351,
+  "days_remaining": 14,
+  "week": 51,
+  "location": "Barcelona",
+  "sunrise": "08:11",
+  "sunset": "17:22",
+  "moon_phase": "quart creixent",
+  "saints": [
+    "Sant Llàtzer"
+  ],
+  "saint_source": {
+    "name": "Conferència Episcopal Tarraconense",
+    "url": "https://santoral.tarraconense.cat/Calendari/2026/12/17",
+    "status": "live"
+  },
+  "efemerides": [
+    {
+      "year": 1811,
+      "title": "Sansana ( Departament de Potosí , Bolívia ): els independentistes del Riu de la Plata…",
+      "text": "Sansana ( Departament de Potosí , Bolívia ): els independentistes del Riu de la Plata guanyen el combat de Sansana durant la primera expedició auxiliadora de l'Alt Perú durant la Guerra de la Independència Argentina.",
+      "scope": "CAT",
+      "territory": "Països Catalans",
+      "category": "historia_politica_geografia",
+      "importance": 3,
+      "source_name": "Viquipèdia catalana — efemèrides del dia",
+      "source_url": "https://ca.wikipedia.org/wiki/17_de_desembre",
+      "verified": false,
+      "origin": "automatic",
+      "score": 11
+    },
+    {
+      "year": null,
+      "title": "1504 , Granada (Andalusia) , Espanya : hi arriba el cadàver d' Isabel I de Castella per…",
+      "text": "1504 , Granada (Andalusia) , Espanya : hi arriba el cadàver d' Isabel I de Castella per ser-hi enterrat, procedent de Medina del Campo , on la reina havia mort tres setmanes abans.",
+      "scope": "ESP",
+      "territory": "Espanya",
+      "category": "historia_politica_geografia",
+      "importance": 3,
+      "source_name": "Viquipèdia catalana — efemèrides del dia",
+      "source_url": "https://ca.wikipedia.org/wiki/17_de_desembre",
+      "verified": false,
+      "origin": "automatic",
+      "score": 10
+    },
+    {
+      "year": null,
+      "title": "919 , Imperi Romà d'Orient : Romà I Lecapè és coronat emperador de l'Imperí Romà d'Orient.…",
+      "text": "919 , Imperi Romà d'Orient : Romà I Lecapè és coronat emperador de l'Imperí Romà d'Orient. Competeix la regència a l'Imperí Romà d'Orient, amb Constantí VII.",
+      "scope": "EUR",
+      "territory": "Europa",
+      "category": "historia_politica_geografia",
+      "importance": 3,
+      "source_name": "Viquipèdia catalana — efemèrides del dia",
+      "source_url": "https://ca.wikipedia.org/wiki/17_de_desembre",
+      "verified": false,
+      "origin": "automatic",
+      "score": 10
+    },
+    {
+      "year": null,
+      "title": "2002 , Pretòria , Sud-àfrica : el govern de la República Democràtica del Congo i els…",
+      "text": "2002 , Pretòria , Sud-àfrica : el govern de la República Democràtica del Congo i els opositors que el combatien firmen un acord de pau que posa fi a quatre anys de guerra civil, amb prop de 2 milions de persones mortes.",
+      "scope": "GLOBAL",
+      "territory": "Món",
+      "category": "historia_politica_geografia",
+      "importance": 4,
+      "source_name": "Viquipèdia catalana — efemèrides del dia",
+      "source_url": "https://ca.wikipedia.org/wiki/17_de_desembre",
+      "verified": false,
+      "origin": "automatic",
+      "score": 16
+    }
+  ],
+  "scope_order": [
+    "CAT",
+    "ESP",
+    "EUR",
+    "GLOBAL"
+  ],
+  "refrany": null,
+  "seasonal_note": "El desembre concentra feines de poda, manteniment i protecció dels conreus d'hivern.",
+  "seasonal_foods": {
+    "fruites": [
+      "clementina",
+      "pomes vermelles",
+      "taronja navel",
+      "mandarina"
+    ],
+    "hortalisses": [
+      "ceba",
+      "coliflor",
+      "enciam",
+      "bleda",
+      "patata tardana"
+    ],
+    "pesca": [
+      "sípia",
+      "calamar",
+      "lluç"
+    ],
+    "all": {
+      "fruites": [
+        "clementina",
+        "mandarina",
+        "taronja navel",
+        "poma Golden",
+        "pomes vermelles",
+        "poma Fuji",
+        "poma Reineta",
+        "poma Gala",
+        "pera Williams",
+        "pera Blanquilla",
+        "pera Conference",
+        "raïm"
+      ],
+      "hortalisses": [
+        "patata tardana",
+        "ceba",
+        "calçot",
+        "all tendre",
+        "porro",
+        "pèsols",
+        "espinacs",
+        "bleda",
+        "enciam",
+        "escarola",
+        "tomàquet",
+        "pastanaga",
+        "carxofa",
+        "api",
+        "col",
+        "coliflor",
+        "bròquil"
+      ],
+      "pesca": [
+        "galera",
+        "sípia",
+        "llenguado",
+        "calamar",
+        "bonítol",
+        "lluç"
+      ]
+    },
+    "source": {
+      "name": "Generalitat de Catalunya — calendari de productes de temporada",
+      "url": "https://agricultura.gencat.cat/web/.content/04-alimentacio/cadena-alimentaria/codi-bones-practiques-comercials/documents/fitxers-binaris/calendari-productes-temporada.pdf",
+      "note": "La temporada pot variar segons la comarca, l’anyada i les condicions meteorològiques."
+    }
+  },
+  "international_days": [],
+  "quote": {
+    "author": "Joan Maragall",
+    "text": "La sardana és la dansa més bella de totes les danses que es fan i es desfan.",
+    "source": "La sardana"
+  },
+  "generated_at": "2026-12-17T12:53:58+01:00"
+}
