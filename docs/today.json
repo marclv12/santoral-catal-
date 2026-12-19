@@ -1,75 +1,76 @@
 {
-  "date": "2026-12-18",
-  "date_ca": "Divendres, 18 de desembre de 2026",
-  "day_of_year": 352,
-  "days_remaining": 13,
+  "date": "2026-12-19",
+  "date_ca": "Dissabte, 19 de desembre de 2026",
+  "day_of_year": 353,
+  "days_remaining": 12,
   "week": 51,
   "location": "Barcelona",
-  "sunrise": "08:12",
+  "sunrise": "08:13",
   "sunset": "17:23",
-  "moon_phase": "quart creixent",
+  "moon_phase": "gibosa creixent",
   "saints": [
-    "Sant Rufus i sant Zòsim Màrtirs",
-    "Mare de Déu de l'Esperança Advocació mariana"
+    "Sant Francesc Xavier Mau i quatre companys Màrtirs a Tonkin (Vietnam)",
+    "Sant Nemesi Màrtir",
+    "Santa Eva Mare dels humans"
   ],
   "saint_source": {
     "name": "Conferència Episcopal Tarraconense",
-    "url": "https://santoral.tarraconense.cat/Calendari/2026/12/18",
+    "url": "https://santoral.tarraconense.cat/Calendari/2026/12/19",
     "status": "live"
   },
   "efemerides": [
     {
-      "year": null,
-      "title": "1979 , Madrid : El rei Joan Carles I sancionà com a llei orgànica de l'Estat l' Estatut…",
-      "text": "1979 , Madrid : El rei Joan Carles I sancionà com a llei orgànica de l'Estat l' Estatut d'Autonomia de Catalunya (Llei Orgànica 4/1979, de 18 de desembre).",
+      "year": 1932,
+      "title": "Barcelona: Lluís Companys és elegit president del Parlament de Catalunya",
+      "text": "Barcelona: Lluís Companys és elegit president del Parlament de Catalunya.",
       "scope": "CAT",
       "territory": "Països Catalans",
       "category": "historia_politica_geografia",
-      "importance": 4,
+      "importance": 3,
       "source_name": "Viquipèdia catalana — efemèrides del dia",
-      "source_url": "https://ca.wikipedia.org/wiki/18_de_desembre",
+      "source_url": "https://ca.wikipedia.org/wiki/19_de_desembre",
       "verified": false,
       "origin": "automatic",
-      "score": 16
+      "score": 9
     },
     {
-      "year": null,
-      "title": "1499 , Granada : Més de tres mil musulmans es converteixen al cristianisme per evitar ser…",
-      "text": "1499 , Granada : Més de tres mil musulmans es converteixen al cristianisme per evitar ser expulsats de la península Ibèrica.",
+      "year": 2001,
+      "title": "Marroc : L'aleshores cap de l'oposició, José Luis Rodríguez Zapatero visita el Marroc…",
+      "text": "Marroc : L'aleshores cap de l'oposició, José Luis Rodríguez Zapatero visita el Marroc provocant les ires del govern espanyol.",
       "scope": "ESP",
       "territory": "Espanya",
       "category": "historia_politica_geografia",
-      "importance": 2,
+      "importance": 3,
       "source_name": "Viquipèdia catalana — efemèrides del dia",
-      "source_url": "https://ca.wikipedia.org/wiki/18_de_desembre",
+      "source_url": "https://ca.wikipedia.org/wiki/19_de_desembre",
       "verified": false,
       "origin": "automatic",
-      "score": 4
+      "score": 7
     },
     {
-      "year": null,
-      "title": "218 aC , República Romana : les tropes combinades dels cònsols Publi Corneli Escipió i…",
-      "text": "218 aC , República Romana : les tropes combinades dels cònsols Publi Corneli Escipió i Tiberi Semproni Llong I es troben amb les d' Hanníbal al marge esquerre del riu Trebia al sud de Placentia , i són derrotades en la batalla del Trèbia (218 aC).",
+      "year": 1916,
+      "title": "Verdun ( França ): Acaba la batalla de Verdun amb victòria francesa, combat de la Primera…",
+      "text": "Verdun ( França ): Acaba la batalla de Verdun amb victòria francesa, combat de la Primera Guerra Mundial lliurat entre les forces alemanyes i les forces franceses, que comença el 21 de febrer del mateix any.",
       "scope": "EUR",
       "territory": "Europa",
       "category": "historia_politica_geografia",
       "importance": 3,
       "source_name": "Viquipèdia catalana — efemèrides del dia",
-      "source_url": "https://ca.wikipedia.org/wiki/18_de_desembre",
+      "source_url": "https://ca.wikipedia.org/wiki/19_de_desembre",
       "verified": false,
       "origin": "automatic",
-      "score": 11
+      "score": 10
     },
     {
-      "year": null,
-      "title": "1865 , Estats Units : L' esclavatge és abolit als Estats Units, amb la 13a esmena de la…",
-      "text": "1865 , Estats Units : L' esclavatge és abolit als Estats Units, amb la 13a esmena de la Constitució dels Estats Units.",
+      "year": 1998,
+      "title": "Estats Units d'Amèrica : comença el procés de destitució contra el president Bill Clinton…",
+      "text": "Estats Units d'Amèrica : comença el procés de destitució contra el president Bill Clinton per haver mentit sobre la seva relació amb Mònica Lewinsky.",
       "scope": "GLOBAL",
       "territory": "Món",
       "category": "historia_politica_geografia",
       "importance": 3,
       "source_name": "Viquipèdia catalana — efemèrides del dia",
-      "source_url": "https://ca.wikipedia.org/wiki/18_de_desembre",
+      "source_url": "https://ca.wikipedia.org/wiki/19_de_desembre",
       "verified": false,
       "origin": "automatic",
       "score": 10
@@ -85,22 +86,22 @@
   "seasonal_note": "El desembre concentra feines de poda, manteniment i protecció dels conreus d'hivern.",
   "seasonal_foods": {
     "fruites": [
-      "taronja navel",
-      "poma Fuji",
-      "poma Gala",
-      "clementina"
+      "pera Blanquilla",
+      "raïm",
+      "pera Conference",
+      "mandarina"
     ],
     "hortalisses": [
-      "enciam",
-      "pastanaga",
-      "col",
+      "tomàquet",
+      "porro",
       "ceba",
+      "escarola",
       "pèsols"
     ],
     "pesca": [
       "bonítol",
-      "calamar",
-      "sípia"
+      "sípia",
+      "llenguado"
     ],
     "all": {
       "fruites": [
@@ -153,9 +154,9 @@
   },
   "international_days": [],
   "quote": {
-    "author": "Joan Fuster",
-    "text": "Tota política que no fem nosaltres serà feta contra nosaltres.",
-    "source": "Diccionari per a ociosos"
+    "author": "Salvador Espriu",
+    "text": "Ens mantindrem fidels per sempre més al servei d'aquest poble.",
+    "source": "Inici de càntic en el temple"
   },
-  "generated_at": "2026-12-18T12:35:47+01:00"
+  "generated_at": "2026-12-19T11:58:43+01:00"
 }
