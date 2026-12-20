@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-20",
+  "date_ca": "Diumenge, 20 de desembre de 2026",
+  "day_of_year": 354,
+  "days_remaining": 11,
+  "week": 51,
+  "location": "Barcelona",
+  "sunrise": "08:13",
+  "sunset": "17:24",
+  "moon_phase": "gibosa creixent",
+  "saints": [
+    "Sant Domènec de Silos Abat"
+  ],
+  "saint_source": {
+    "name": "Conferència Episcopal Tarraconense",
+    "url": "https://santoral.tarraconense.cat/Calendari/2026/12/20",
+    "status": "live"
+  },
+  "efemerides": [
+    {
+      "year": null,
+      "title": "2003 , Barcelona : Pasqual Maragall pren possessió com a 127è president de la Generalitat de…",
+      "text": "2003 , Barcelona : Pasqual Maragall pren possessió com a 127è president de la Generalitat de Catalunya.",
+      "scope": "CAT",
+      "territory": "Països Catalans",
+      "category": "historia_politica_geografia",
+      "importance": 3,
+      "source_name": "Viquipèdia catalana — efemèrides del dia",
+      "source_url": "https://ca.wikipedia.org/wiki/20_de_desembre",
+      "verified": false,
+      "origin": "automatic",
+      "score": 7
+    },
+    {
+      "year": null,
+      "title": "1973 , Madrid , Espanya : l'organització armada ETA assassina amb una bomba el president del…",
+      "text": "1973 , Madrid , Espanya : l'organització armada ETA assassina amb una bomba el president del govern espanyol Luis Carrero Blanco.",
+      "scope": "ESP",
+      "territory": "Espanya",
+      "category": "historia_politica_geografia",
+      "importance": 3,
+      "source_name": "Viquipèdia catalana — efemèrides del dia",
+      "source_url": "https://ca.wikipedia.org/wiki/20_de_desembre",
+      "verified": false,
+      "origin": "automatic",
+      "score": 10
+    },
+    {
+      "year": null,
+      "title": "1803 , Nova Orleans , Imperi colonial francès : al palau del Cabildo se celebra la cerimònia…",
+      "text": "1803 , Nova Orleans , Imperi colonial francès : al palau del Cabildo se celebra la cerimònia de cessió de la Louisiana (Nova França) als Estats Units per part de França , segons l'acord de compra de la Louisiana signat el 30 d'abril del mateix any entre Napoleó i el President dels Estats Units Thomas Jefferson.",
+      "scope": "EUR",
+      "territory": "Europa",
+      "category": "historia_politica_geografia",
+      "importance": 4,
+      "source_name": "Viquipèdia catalana — efemèrides del dia",
+      "source_url": "https://ca.wikipedia.org/wiki/20_de_desembre",
+      "verified": false,
+      "origin": "automatic",
+      "score": 14
+    },
+    {
+      "year": null,
+      "title": "1860 , Columbia , Carolina del Sud : l'Assemblea de l'estat declara dissolta la unió amb els…",
+      "text": "1860 , Columbia , Carolina del Sud : l'Assemblea de l'estat declara dissolta la unió amb els Estats Units , fet que desencadena la Guerra de Secessió.",
+      "scope": "GLOBAL",
+      "territory": "Món",
+      "category": "historia_politica_geografia",
+      "importance": 3,
+      "source_name": "Viquipèdia catalana — efemèrides del dia",
+      "source_url": "https://ca.wikipedia.org/wiki/20_de_desembre",
+      "verified": false,
+      "origin": "automatic",
+      "score": 10
+    }
+  ],
+  "scope_order": [
+    "CAT",
+    "ESP",
+    "EUR",
+    "GLOBAL"
+  ],
+  "refrany": null,
+  "seasonal_note": "El desembre concentra feines de poda, manteniment i protecció dels conreus d'hivern.",
+  "seasonal_foods": {
+    "fruites": [
+      "clementina",
+      "raïm",
+      "poma Reineta",
+      "poma Fuji"
+    ],
+    "hortalisses": [
+      "patata tardana",
+      "pastanaga",
+      "tomàquet",
+      "api",
+      "col"
+    ],
+    "pesca": [
+      "sípia",
+      "lluç",
+      "llenguado"
+    ],
+    "all": {
+      "fruites": [
+        "clementina",
+        "mandarina",
+        "taronja navel",
+        "poma Golden",
+        "pomes vermelles",
+        "poma Fuji",
+        "poma Reineta",
+        "poma Gala",
+        "pera Williams",
+        "pera Blanquilla",
+        "pera Conference",
+        "raïm"
+      ],
+      "hortalisses": [
+        "patata tardana",
+        "ceba",
+        "calçot",
+        "all tendre",
+        "porro",
+        "pèsols",
+        "espinacs",
+        "bleda",
+        "enciam",
+        "escarola",
+        "tomàquet",
+        "pastanaga",
+        "carxofa",
+        "api",
+        "col",
+        "coliflor",
+        "bròquil"
+      ],
+      "pesca": [
+        "galera",
+        "sípia",
+        "llenguado",
+        "calamar",
+        "bonítol",
+        "lluç"
+      ]
+    },
+    "source": {
+      "name": "Generalitat de Catalunya — calendari de productes de temporada",
+      "url": "https://agricultura.gencat.cat/web/.content/04-alimentacio/cadena-alimentaria/codi-bones-practiques-comercials/documents/fitxers-binaris/calendari-productes-temporada.pdf",
+      "note": "La temporada pot variar segons la comarca, l’anyada i les condicions meteorològiques."
+    }
+  },
+  "international_days": [],
+  "quote": {
+    "author": "Joan Maragall",
+    "text": "La sardana és la dansa més bella de totes les danses que es fan i es desfan.",
+    "source": "La sardana"
+  },
+  "generated_at": "2026-12-20T12:06:50+01:00"
+}
