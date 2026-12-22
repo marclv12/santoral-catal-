@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-22",
+  "date_ca": "Dimarts, 22 de desembre de 2026",
+  "day_of_year": 356,
+  "days_remaining": 9,
+  "week": 52,
+  "location": "Barcelona",
+  "sunrise": "08:14",
+  "sunset": "17:25",
+  "moon_phase": "gibosa creixent",
+  "saints": [
+    "Santa Francesca Xavier Cabrini Fundadora"
+  ],
+  "saint_source": {
+    "name": "Conferència Episcopal Tarraconense",
+    "url": "https://santoral.tarraconense.cat/Calendari/2026/12/22",
+    "status": "live"
+  },
+  "efemerides": [
+    {
+      "year": 1979,
+      "title": "Madrid : El Butlletí Oficial de l'Estat publica la Llei Orgànica 4/1979, del 18 de desembre…",
+      "text": "Madrid : El Butlletí Oficial de l'Estat publica la Llei Orgànica 4/1979, del 18 de desembre , de l' Estatut d'Autonomia de Catalunya.",
+      "scope": "CAT",
+      "territory": "Països Catalans",
+      "category": "historia_politica_geografia",
+      "importance": 4,
+      "source_name": "Viquipèdia catalana — efemèrides del dia",
+      "source_url": "https://ca.wikipedia.org/wiki/22_de_desembre",
+      "verified": false,
+      "origin": "automatic",
+      "score": 13
+    },
+    {
+      "year": 1936,
+      "title": "desembarca a Cadis , el primer contingent de 3.000 \" Camises Negres \" italians per unir-se…",
+      "text": "desembarca a Cadis , el primer contingent de 3.000 \" Camises Negres \" italians per unir-se als rebels en la Guerra Civil espanyola.",
+      "scope": "ESP",
+      "territory": "Espanya",
+      "category": "historia_politica_geografia",
+      "importance": 3,
+      "source_name": "Viquipèdia catalana — efemèrides del dia",
+      "source_url": "https://ca.wikipedia.org/wiki/22_de_desembre",
+      "verified": false,
+      "origin": "automatic",
+      "score": 7
+    },
+    {
+      "year": 69,
+      "title": "Roma ( Itàlia ): amb la mort d' Aule Vitel·li , Vespasià esdevé emperador romà després que…",
+      "text": "Roma ( Itàlia ): amb la mort d' Aule Vitel·li , Vespasià esdevé emperador romà després que -el mateix any- Tiberi Alexandre , prefecte d' Egipte , l'en proclamés a Alexandria.",
+      "scope": "EUR",
+      "territory": "Europa",
+      "category": "historia_politica_geografia",
+      "importance": 3,
+      "source_name": "Viquipèdia catalana — efemèrides del dia",
+      "source_url": "https://ca.wikipedia.org/wiki/22_de_desembre",
+      "verified": false,
+      "origin": "automatic",
+      "score": 10
+    },
+    {
+      "year": 1465,
+      "title": "Sint-Truiden ( Principat de Lieja ): se signa la Pau de Sint-Truiden que significa l'annexió…",
+      "text": "Sint-Truiden ( Principat de Lieja ): se signa la Pau de Sint-Truiden que significa l'annexió de fet del principat de Lieja al ducat de Borgonya.",
+      "scope": "GLOBAL",
+      "territory": "Món",
+      "category": "historia_politica_geografia",
+      "importance": 4,
+      "source_name": "Viquipèdia catalana — efemèrides del dia",
+      "source_url": "https://ca.wikipedia.org/wiki/22_de_desembre",
+      "verified": false,
+      "origin": "automatic",
+      "score": 13
+    }
+  ],
+  "scope_order": [
+    "CAT",
+    "ESP",
+    "EUR",
+    "GLOBAL"
+  ],
+  "refrany": null,
+  "seasonal_note": "El desembre concentra feines de poda, manteniment i protecció dels conreus d'hivern.",
+  "seasonal_foods": {
+    "fruites": [
+      "poma Reineta",
+      "pera Conference",
+      "mandarina",
+      "poma Fuji"
+    ],
+    "hortalisses": [
+      "all tendre",
+      "patata tardana",
+      "coliflor",
+      "ceba",
+      "tomàquet"
+    ],
+    "pesca": [
+      "calamar",
+      "llenguado",
+      "lluç"
+    ],
+    "all": {
+      "fruites": [
+        "clementina",
+        "mandarina",
+        "taronja navel",
+        "poma Golden",
+        "pomes vermelles",
+        "poma Fuji",
+        "poma Reineta",
+        "poma Gala",
+        "pera Williams",
+        "pera Blanquilla",
+        "pera Conference",
+        "raïm"
+      ],
+      "hortalisses": [
+        "patata tardana",
+        "ceba",
+        "calçot",
+        "all tendre",
+        "porro",
+        "pèsols",
+        "espinacs",
+        "bleda",
+        "enciam",
+        "escarola",
+        "tomàquet",
+        "pastanaga",
+        "carxofa",
+        "api",
+        "col",
+        "coliflor",
+        "bròquil"
+      ],
+      "pesca": [
+        "galera",
+        "sípia",
+        "llenguado",
+        "calamar",
+        "bonítol",
+        "lluç"
+      ]
+    },
+    "source": {
+      "name": "Generalitat de Catalunya — calendari de productes de temporada",
+      "url": "https://agricultura.gencat.cat/web/.content/04-alimentacio/cadena-alimentaria/codi-bones-practiques-comercials/documents/fitxers-binaris/calendari-productes-temporada.pdf",
+      "note": "La temporada pot variar segons la comarca, l’anyada i les condicions meteorològiques."
+    }
+  },
+  "international_days": [],
+  "quote": {
+    "author": "Joan Maragall",
+    "text": "La sardana és la dansa més bella de totes les danses que es fan i es desfan.",
+    "source": "La sardana"
+  },
+  "generated_at": "2026-12-22T13:57:00+01:00"
+}
