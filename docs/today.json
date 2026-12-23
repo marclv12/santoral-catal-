@@ -1,74 +1,61 @@
 {
-  "date": "2026-12-22",
-  "date_ca": "Dimarts, 22 de desembre de 2026",
-  "day_of_year": 356,
-  "days_remaining": 9,
+  "date": "2026-12-23",
+  "date_ca": "Dimecres, 23 de desembre de 2026",
+  "day_of_year": 357,
+  "days_remaining": 8,
   "week": 52,
   "location": "Barcelona",
-  "sunrise": "08:14",
+  "sunrise": "08:15",
   "sunset": "17:25",
-  "moon_phase": "gibosa creixent",
+  "moon_phase": "lluna plena",
   "saints": [
-    "Santa Francesca Xavier Cabrini Fundadora"
+    "Sant Joan de Kety Prevere",
+    "Santa Victòria Verge i màrtir"
   ],
   "saint_source": {
     "name": "Conferència Episcopal Tarraconense",
-    "url": "https://santoral.tarraconense.cat/Calendari/2026/12/22",
+    "url": "https://santoral.tarraconense.cat/Calendari/2026/12/23",
     "status": "live"
   },
   "efemerides": [
     {
-      "year": 1979,
-      "title": "Madrid : El Butlletí Oficial de l'Estat publica la Llei Orgànica 4/1979, del 18 de desembre…",
-      "text": "Madrid : El Butlletí Oficial de l'Estat publica la Llei Orgànica 4/1979, del 18 de desembre , de l' Estatut d'Autonomia de Catalunya.",
+      "year": 1711,
+      "title": "Cardona ( Bages ): l'exèrcit borbònic es retira del Setge de Cardona del 1711 durant la…",
+      "text": "Cardona ( Bages ): l'exèrcit borbònic es retira del Setge de Cardona del 1711 durant la Guerra de Successió Espanyola.",
       "scope": "CAT",
       "territory": "Països Catalans",
       "category": "historia_politica_geografia",
-      "importance": 4,
-      "source_name": "Viquipèdia catalana — efemèrides del dia",
-      "source_url": "https://ca.wikipedia.org/wiki/22_de_desembre",
-      "verified": false,
-      "origin": "automatic",
-      "score": 13
-    },
-    {
-      "year": 1936,
-      "title": "desembarca a Cadis , el primer contingent de 3.000 \" Camises Negres \" italians per unir-se…",
-      "text": "desembarca a Cadis , el primer contingent de 3.000 \" Camises Negres \" italians per unir-se als rebels en la Guerra Civil espanyola.",
-      "scope": "ESP",
-      "territory": "Espanya",
-      "category": "historia_politica_geografia",
       "importance": 3,
       "source_name": "Viquipèdia catalana — efemèrides del dia",
-      "source_url": "https://ca.wikipedia.org/wiki/22_de_desembre",
-      "verified": false,
-      "origin": "automatic",
-      "score": 7
-    },
-    {
-      "year": 69,
-      "title": "Roma ( Itàlia ): amb la mort d' Aule Vitel·li , Vespasià esdevé emperador romà després que…",
-      "text": "Roma ( Itàlia ): amb la mort d' Aule Vitel·li , Vespasià esdevé emperador romà després que -el mateix any- Tiberi Alexandre , prefecte d' Egipte , l'en proclamés a Alexandria.",
-      "scope": "EUR",
-      "territory": "Europa",
-      "category": "historia_politica_geografia",
-      "importance": 3,
-      "source_name": "Viquipèdia catalana — efemèrides del dia",
-      "source_url": "https://ca.wikipedia.org/wiki/22_de_desembre",
+      "source_url": "https://ca.wikipedia.org/wiki/23_de_desembre",
       "verified": false,
       "origin": "automatic",
       "score": 10
     },
     {
-      "year": 1465,
-      "title": "Sint-Truiden ( Principat de Lieja ): se signa la Pau de Sint-Truiden que significa l'annexió…",
-      "text": "Sint-Truiden ( Principat de Lieja ): se signa la Pau de Sint-Truiden que significa l'annexió de fet del principat de Lieja al ducat de Borgonya.",
+      "year": null,
+      "title": "1939 , Le Havre : Salpa el vaixell De Grasse cap a Nova York amb republicans espanyols camí…",
+      "text": "1939 , Le Havre : Salpa el vaixell De Grasse cap a Nova York amb republicans espanyols camí de l'exili, que continuarien el trajecte en tren i arribarien Tampico (ciutat mexicana).",
+      "scope": "ESP",
+      "territory": "Espanya",
+      "category": "historia_politica_geografia",
+      "importance": 3,
+      "source_name": "Viquipèdia catalana — efemèrides del dia",
+      "source_url": "https://ca.wikipedia.org/wiki/23_de_desembre",
+      "verified": false,
+      "origin": "automatic",
+      "score": 7
+    },
+    {
+      "year": 2008,
+      "title": "Es produeix un cop d'estat a Guinea hores després de la mort del president Lansana Conté",
+      "text": "Es produeix un cop d'estat a Guinea hores després de la mort del president Lansana Conté.",
       "scope": "GLOBAL",
       "territory": "Món",
       "category": "historia_politica_geografia",
       "importance": 4,
       "source_name": "Viquipèdia catalana — efemèrides del dia",
-      "source_url": "https://ca.wikipedia.org/wiki/22_de_desembre",
+      "source_url": "https://ca.wikipedia.org/wiki/23_de_desembre",
       "verified": false,
       "origin": "automatic",
       "score": 13
@@ -84,22 +71,22 @@
   "seasonal_note": "El desembre concentra feines de poda, manteniment i protecció dels conreus d'hivern.",
   "seasonal_foods": {
     "fruites": [
-      "poma Reineta",
-      "pera Conference",
-      "mandarina",
-      "poma Fuji"
+      "taronja navel",
+      "poma Gala",
+      "pomes vermelles",
+      "clementina"
     ],
     "hortalisses": [
-      "all tendre",
+      "bròquil",
+      "api",
       "patata tardana",
-      "coliflor",
-      "ceba",
-      "tomàquet"
+      "calçot",
+      "pèsols"
     ],
     "pesca": [
-      "calamar",
       "llenguado",
-      "lluç"
+      "calamar",
+      "sípia"
     ],
     "all": {
       "fruites": [
@@ -156,5 +143,5 @@
     "text": "La sardana és la dansa més bella de totes les danses que es fan i es desfan.",
     "source": "La sardana"
   },
-  "generated_at": "2026-12-22T13:57:00+01:00"
+  "generated_at": "2026-12-23T13:39:27+01:00"
 }
