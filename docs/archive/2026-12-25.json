@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-25",
+  "date_ca": "Divendres, 25 de desembre de 2026",
+  "day_of_year": 359,
+  "days_remaining": 6,
+  "week": 52,
+  "location": "Barcelona",
+  "sunrise": "08:15",
+  "sunset": "17:26",
+  "moon_phase": "lluna plena",
+  "saints": [
+    "Santa Maria, Mare de DÃ©u",
+    "Sant Basili el Gran (330-379), bisbe de Cesarea de la CapadÃ²cia, i sant Gregori NacianzÃ¨ (330-390), bisbe de Constantinoble, doctors de l'EsglÃ©sia",
+    "Sant Anter, papa (grec, 235-236) i mr",
+    "Sant Rigobert, bisbe",
+    "Sant TelÃ¨sfor, papa (grec, 125-136) i mr",
+    "Sant Ramon de Penyafort (+1275), prev. dominicÃ, del PenedÃ¨s, patrÃ³ dels juristes i canonistes",
+    "Sant ApolÂ·linar, bisbe",
+    "Sant Eulogi de CÃ²rdova, prev. i mr. (859) mossÃ rab",
+    "Sant AgatÃ³, papa (siciliÃ, 678-681)",
+    "Sant Higini, papa (grec, 136-140) i mr",
+    "Sant Arcadi, mr",
+    "Sant Hilari (+367), bisbe de Poitiers i doctor de l'EsglÃ©sia"
+  ],
+  "saint_source": {
+    "name": "Santoral català — eCampmany",
+    "url": "https://www.ecampmany.com/santoral/",
+    "status": "live"
+  },
+  "efemerides": [
+    {
+      "year": 1921,
+      "title": "Barcelona : Inauguració de l' Estadi Català a la Foixarda",
+      "text": "Barcelona : Inauguració de l' Estadi Català a la Foixarda.",
+      "scope": "CAT",
+      "territory": "Països Catalans",
+      "category": "historia_politica_geografia",
+      "importance": 3,
+      "source_name": "Viquipèdia catalana — efemèrides del dia",
+      "source_url": "https://ca.wikipedia.org/wiki/25_de_desembre",
+      "verified": false,
+      "origin": "automatic",
+      "score": 6
+    },
+    {
+      "year": 1780,
+      "title": "Aranjuez ( Comunitat de Madrid ): Espanya signa amb el Marroc el Tractat d'Aranjuez de 1780…",
+      "text": "Aranjuez ( Comunitat de Madrid ): Espanya signa amb el Marroc el Tractat d'Aranjuez de 1780 en el que, a canvi de la cessió de territoris al nord d'Àfrica del primer al segon, el Marroc reconeix la titularitat de Melilla a Espanya.",
+      "scope": "ESP",
+      "territory": "Espanya",
+      "category": "historia_politica_geografia",
+      "importance": 4,
+      "source_name": "Viquipèdia catalana — efemèrides del dia",
+      "source_url": "https://ca.wikipedia.org/wiki/25_de_desembre",
+      "verified": false,
+      "origin": "automatic",
+      "score": 13
+    },
+    {
+      "year": 800,
+      "title": "Romaː Carlemany és coronat emperador de l' Imperi Romà d'Occident pe Lleó III",
+      "text": "Romaː Carlemany és coronat emperador de l' Imperi Romà d'Occident pe Lleó III.",
+      "scope": "EUR",
+      "territory": "Europa",
+      "category": "historia_politica_geografia",
+      "importance": 3,
+      "source_name": "Viquipèdia catalana — efemèrides del dia",
+      "source_url": "https://ca.wikipedia.org/wiki/25_de_desembre",
+      "verified": false,
+      "origin": "automatic",
+      "score": 10
+    },
+    {
+      "year": 1991,
+      "title": "Mikhaïl Gorbatxov dimiteix com a president de la Unió Soviètica",
+      "text": "Mikhaïl Gorbatxov dimiteix com a president de la Unió Soviètica.",
+      "scope": "GLOBAL",
+      "territory": "Món",
+      "category": "historia_politica_geografia",
+      "importance": 3,
+      "source_name": "Viquipèdia catalana — efemèrides del dia",
+      "source_url": "https://ca.wikipedia.org/wiki/25_de_desembre",
+      "verified": false,
+      "origin": "automatic",
+      "score": 6
+    }
+  ],
+  "scope_order": [
+    "CAT",
+    "ESP",
+    "EUR",
+    "GLOBAL"
+  ],
+  "refrany": null,
+  "seasonal_note": "El desembre concentra feines de poda, manteniment i protecció dels conreus d'hivern.",
+  "seasonal_foods": {
+    "fruites": [
+      "poma Reineta",
+      "taronja navel",
+      "mandarina",
+      "pomes vermelles"
+    ],
+    "hortalisses": [
+      "porro",
+      "enciam",
+      "escarola",
+      "api",
+      "patata tardana"
+    ],
+    "pesca": [
+      "calamar",
+      "lluç",
+      "sípia"
+    ],
+    "all": {
+      "fruites": [
+        "clementina",
+        "mandarina",
+        "taronja navel",
+        "poma Golden",
+        "pomes vermelles",
+        "poma Fuji",
+        "poma Reineta",
+        "poma Gala",
+        "pera Williams",
+        "pera Blanquilla",
+        "pera Conference",
+        "raïm"
+      ],
+      "hortalisses": [
+        "patata tardana",
+        "ceba",
+        "calçot",
+        "all tendre",
+        "porro",
+        "pèsols",
+        "espinacs",
+        "bleda",
+        "enciam",
+        "escarola",
+        "tomàquet",
+        "pastanaga",
+        "carxofa",
+        "api",
+        "col",
+        "coliflor",
+        "bròquil"
+      ],
+      "pesca": [
+        "galera",
+        "sípia",
+        "llenguado",
+        "calamar",
+        "bonítol",
+        "lluç"
+      ]
+    },
+    "source": {
+      "name": "Generalitat de Catalunya — calendari de productes de temporada",
+      "url": "https://agricultura.gencat.cat/web/.content/04-alimentacio/cadena-alimentaria/codi-bones-practiques-comercials/documents/fitxers-binaris/calendari-productes-temporada.pdf",
+      "note": "La temporada pot variar segons la comarca, l’anyada i les condicions meteorològiques."
+    }
+  },
+  "international_days": [],
+  "quote": {
+    "author": "Miquel Martí i Pol",
+    "text": "Tot està per fer i tot és possible.",
+    "source": "Ara mateix"
+  },
+  "generated_at": "2026-12-25T13:34:39+01:00"
+}
