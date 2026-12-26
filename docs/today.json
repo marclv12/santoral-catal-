@@ -1,88 +1,77 @@
 {
-  "date": "2026-12-25",
-  "date_ca": "Divendres, 25 de desembre de 2026",
-  "day_of_year": 359,
-  "days_remaining": 6,
+  "date": "2026-12-26",
+  "date_ca": "Dissabte, 26 de desembre de 2026",
+  "day_of_year": 360,
+  "days_remaining": 5,
   "week": 52,
   "location": "Barcelona",
-  "sunrise": "08:15",
-  "sunset": "17:26",
-  "moon_phase": "lluna plena",
+  "sunrise": "08:16",
+  "sunset": "17:27",
+  "moon_phase": "gibosa minvant",
   "saints": [
-    "Santa Maria, Mare de DÃ©u",
-    "Sant Basili el Gran (330-379), bisbe de Cesarea de la CapadÃ²cia, i sant Gregori NacianzÃ¨ (330-390), bisbe de Constantinoble, doctors de l'EsglÃ©sia",
-    "Sant Anter, papa (grec, 235-236) i mr",
-    "Sant Rigobert, bisbe",
-    "Sant TelÃ¨sfor, papa (grec, 125-136) i mr",
-    "Sant Ramon de Penyafort (+1275), prev. dominicÃ, del PenedÃ¨s, patrÃ³ dels juristes i canonistes",
-    "Sant ApolÂ·linar, bisbe",
-    "Sant Eulogi de CÃ²rdova, prev. i mr. (859) mossÃ rab",
-    "Sant AgatÃ³, papa (siciliÃ, 678-681)",
-    "Sant Higini, papa (grec, 136-140) i mr",
-    "Sant Arcadi, mr",
-    "Sant Hilari (+367), bisbe de Poitiers i doctor de l'EsglÃ©sia"
+    "Sant Esteve Promàrtir"
   ],
   "saint_source": {
-    "name": "Santoral català — eCampmany",
-    "url": "https://www.ecampmany.com/santoral/",
+    "name": "Conferència Episcopal Tarraconense",
+    "url": "https://santoral.tarraconense.cat/Calendari/2026/12/26",
     "status": "live"
   },
   "efemerides": [
     {
-      "year": 1921,
-      "title": "Barcelona : Inauguració de l' Estadi Català a la Foixarda",
-      "text": "Barcelona : Inauguració de l' Estadi Català a la Foixarda.",
+      "year": 1995,
+      "title": "Barcelona : Partit d'homenatge a Epi , retirat al mes de juny, retirant-se la seva samarreta…",
+      "text": "Barcelona : Partit d'homenatge a Epi , retirat al mes de juny, retirant-se la seva samarreta i rebent l' Orde Olímpica.",
       "scope": "CAT",
       "territory": "Països Catalans",
       "category": "historia_politica_geografia",
-      "importance": 3,
+      "importance": 2,
       "source_name": "Viquipèdia catalana — efemèrides del dia",
-      "source_url": "https://ca.wikipedia.org/wiki/25_de_desembre",
+      "source_url": "https://ca.wikipedia.org/wiki/26_de_desembre",
       "verified": false,
       "origin": "automatic",
-      "score": 6
+      "score": 4
     },
     {
-      "year": 1780,
-      "title": "Aranjuez ( Comunitat de Madrid ): Espanya signa amb el Marroc el Tractat d'Aranjuez de 1780…",
-      "text": "Aranjuez ( Comunitat de Madrid ): Espanya signa amb el Marroc el Tractat d'Aranjuez de 1780 en el que, a canvi de la cessió de territoris al nord d'Àfrica del primer al segon, el Marroc reconeix la titularitat de Melilla a Espanya.",
+      "year": 1661,
+      "title": "La Haia : signatura del Tractat de partició del ducat de Limburg i els Països enllà del Mosa…",
+      "text": "La Haia : signatura del Tractat de partició del ducat de Limburg i els Països enllà del Mosa entre Espanya i la república de les Set Províncies Unides.",
       "scope": "ESP",
       "territory": "Espanya",
       "category": "historia_politica_geografia",
       "importance": 4,
       "source_name": "Viquipèdia catalana — efemèrides del dia",
-      "source_url": "https://ca.wikipedia.org/wiki/25_de_desembre",
+      "source_url": "https://ca.wikipedia.org/wiki/26_de_desembre",
       "verified": false,
       "origin": "automatic",
       "score": 13
     },
     {
-      "year": 800,
-      "title": "Romaː Carlemany és coronat emperador de l' Imperi Romà d'Occident pe Lleó III",
-      "text": "Romaː Carlemany és coronat emperador de l' Imperi Romà d'Occident pe Lleó III.",
+      "year": 1805,
+      "title": "Àustria i França signen el Tractat de Pressburg , que posa fí a la guerra de la Tercera Coalició",
+      "text": "Àustria i França signen el Tractat de Pressburg , que posa fí a la guerra de la Tercera Coalició.",
       "scope": "EUR",
       "territory": "Europa",
       "category": "historia_politica_geografia",
       "importance": 3,
       "source_name": "Viquipèdia catalana — efemèrides del dia",
-      "source_url": "https://ca.wikipedia.org/wiki/25_de_desembre",
+      "source_url": "https://ca.wikipedia.org/wiki/26_de_desembre",
       "verified": false,
       "origin": "automatic",
       "score": 10
     },
     {
-      "year": 1991,
-      "title": "Mikhaïl Gorbatxov dimiteix com a president de la Unió Soviètica",
-      "text": "Mikhaïl Gorbatxov dimiteix com a president de la Unió Soviètica.",
+      "year": 1776,
+      "title": "Trenton ( Nova Jersey , EUA ): Els americans guanyen la batalla de Trenton durant la Guerra…",
+      "text": "Trenton ( Nova Jersey , EUA ): Els americans guanyen la batalla de Trenton durant la Guerra d'Independència dels Estats Units.",
       "scope": "GLOBAL",
       "territory": "Món",
       "category": "historia_politica_geografia",
-      "importance": 3,
+      "importance": 4,
       "source_name": "Viquipèdia catalana — efemèrides del dia",
-      "source_url": "https://ca.wikipedia.org/wiki/25_de_desembre",
+      "source_url": "https://ca.wikipedia.org/wiki/26_de_desembre",
       "verified": false,
       "origin": "automatic",
-      "score": 6
+      "score": 16
     }
   ],
   "scope_order": [
@@ -95,22 +84,22 @@
   "seasonal_note": "El desembre concentra feines de poda, manteniment i protecció dels conreus d'hivern.",
   "seasonal_foods": {
     "fruites": [
-      "poma Reineta",
-      "taronja navel",
-      "mandarina",
-      "pomes vermelles"
+      "raïm",
+      "poma Gala",
+      "clementina",
+      "poma Fuji"
     ],
     "hortalisses": [
       "porro",
+      "col",
       "enciam",
-      "escarola",
-      "api",
+      "calçot",
       "patata tardana"
     ],
     "pesca": [
-      "calamar",
+      "galera",
       "lluç",
-      "sípia"
+      "calamar"
     ],
     "all": {
       "fruites": [
@@ -163,9 +152,9 @@
   },
   "international_days": [],
   "quote": {
-    "author": "Miquel Martí i Pol",
-    "text": "Tot està per fer i tot és possible.",
-    "source": "Ara mateix"
+    "author": "Joan Maragall",
+    "text": "La sardana és la dansa més bella de totes les danses que es fan i es desfan.",
+    "source": "La sardana"
   },
-  "generated_at": "2026-12-25T13:34:39+01:00"
+  "generated_at": "2026-12-26T12:55:17+01:00"
 }
