@@ -1,0 +1,157 @@
+{
+  "date": "2027-01-02",
+  "date_ca": "Dissabte, 2 de gener de 2027",
+  "day_of_year": 2,
+  "days_remaining": 363,
+  "week": 53,
+  "location": "Barcelona",
+  "sunrise": "08:17",
+  "sunset": "17:32",
+  "moon_phase": "minvant",
+  "saints": [
+    "Sant Basili el Gran i sant Gregori Nazianzè Bisbes i doctors de l'Església",
+    "Sant Macari d'Alexandria Prevere"
+  ],
+  "saint_source": {
+    "name": "Conferència Episcopal Tarraconense",
+    "url": "https://santoral.tarraconense.cat/Calendari/2027/1/2",
+    "status": "live"
+  },
+  "efemerides": [
+    {
+      "year": 1809,
+      "title": "Castelló d'Empúries ( Alt Empordà ): l'exèrcit napoleònic perd quan els sometents li fan una…",
+      "text": "Castelló d'Empúries ( Alt Empordà ): l'exèrcit napoleònic perd quan els sometents li fan una emboscada en la batalla de Castelló d'Empúries durant la guerra del Francès.",
+      "scope": "CAT",
+      "territory": "Països Catalans",
+      "category": "historia_politica_geografia",
+      "importance": 3,
+      "source_name": "Viquipèdia catalana — efemèrides del dia",
+      "source_url": "https://ca.wikipedia.org/wiki/2_de_gener",
+      "verified": false,
+      "origin": "automatic",
+      "score": 10
+    },
+    {
+      "year": 1492,
+      "title": "Granada , regne de Granada : l' ocupació de la ciutat per les tropes castellanes posa fi a…",
+      "text": "Granada , regne de Granada : l' ocupació de la ciutat per les tropes castellanes posa fi a la Guerra de Granada.",
+      "scope": "ESP",
+      "territory": "Espanya",
+      "category": "historia_politica_geografia",
+      "importance": 4,
+      "source_name": "Viquipèdia catalana — efemèrides del dia",
+      "source_url": "https://ca.wikipedia.org/wiki/2_de_gener",
+      "verified": false,
+      "origin": "automatic",
+      "score": 13
+    },
+    {
+      "year": 1817,
+      "title": "La Valla-en-Gier (França, prop de Lió): fundació de la congregació dels Germans Maristes de…",
+      "text": "La Valla-en-Gier (França, prop de Lió): fundació de la congregació dels Germans Maristes de les Escoles per Marcel·lí Champagnat.",
+      "scope": "EUR",
+      "territory": "Europa",
+      "category": "historia_politica_geografia",
+      "importance": 3,
+      "source_name": "Viquipèdia catalana — efemèrides del dia",
+      "source_url": "https://ca.wikipedia.org/wiki/2_de_gener",
+      "verified": false,
+      "origin": "automatic",
+      "score": 7
+    },
+    {
+      "year": 2011,
+      "title": "Chicago , Estats Units : es publica per darrer cop la tira de còmic Brenda Starr, Reporter ,…",
+      "text": "Chicago , Estats Units : es publica per darrer cop la tira de còmic Brenda Starr, Reporter , de Dale Messick.",
+      "scope": "GLOBAL",
+      "territory": "Món",
+      "category": "historia_politica_geografia",
+      "importance": 3,
+      "source_name": "Viquipèdia catalana — efemèrides del dia",
+      "source_url": "https://ca.wikipedia.org/wiki/2_de_gener",
+      "verified": false,
+      "origin": "automatic",
+      "score": 7
+    }
+  ],
+  "scope_order": [
+    "CAT",
+    "ESP",
+    "EUR",
+    "GLOBAL"
+  ],
+  "refrany": null,
+  "seasonal_note": "Gener és temps de poda, de preparar la terra i de protegir els conreus de les glaçades.",
+  "seasonal_foods": {
+    "fruites": [
+      "taronja navel",
+      "pera Blanquilla",
+      "pomes vermelles",
+      "pera Conference"
+    ],
+    "hortalisses": [
+      "faves",
+      "pèsols",
+      "calçot",
+      "escarola",
+      "enciam"
+    ],
+    "pesca": [
+      "maire",
+      "lluç",
+      "sípia"
+    ],
+    "all": {
+      "fruites": [
+        "clementina",
+        "mandarina",
+        "taronja navel",
+        "poma Golden",
+        "pomes vermelles",
+        "poma Fuji",
+        "poma Reineta",
+        "poma Gala",
+        "pera Blanquilla",
+        "pera Conference"
+      ],
+      "hortalisses": [
+        "ceba",
+        "calçot",
+        "all tendre",
+        "porro",
+        "faves",
+        "pèsols",
+        "espinacs",
+        "bleda",
+        "enciam",
+        "escarola",
+        "pastanaga",
+        "carxofa",
+        "api",
+        "col",
+        "coliflor",
+        "bròquil"
+      ],
+      "pesca": [
+        "maire",
+        "galera",
+        "sípia",
+        "llenguado",
+        "lluç"
+      ]
+    },
+    "source": {
+      "name": "Generalitat de Catalunya — calendari de productes de temporada",
+      "url": "https://agricultura.gencat.cat/web/.content/04-alimentacio/cadena-alimentaria/codi-bones-practiques-comercials/documents/fitxers-binaris/calendari-productes-temporada.pdf",
+      "note": "La temporada pot variar segons la comarca, l’anyada i les condicions meteorològiques."
+    }
+  },
+  "international_days": [],
+  "quote": {
+    "author": "Joan Maragall",
+    "text": "La sardana és la dansa més bella de totes les danses que es fan i es desfan.",
+    "source": "La sardana"
+  },
+  "generated_at": "2027-01-02T13:36:56+01:00"
+}
